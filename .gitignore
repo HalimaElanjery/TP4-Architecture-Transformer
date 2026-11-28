@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+household_power_consumption.txt
+corpus.txt
